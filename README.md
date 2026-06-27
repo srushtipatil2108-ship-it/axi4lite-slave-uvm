@@ -1,2 +1,2 @@
 # axi4lite-slave-uvm
-AXI4-Lite Slave Design and Verification with UVM | RTL-to-GDSII using OpenROAD
+AXI4-Lite Slave RTL Design, UVM Verification, Functional Coverage Analysis, and RTL-to-GDSII Implementation using OpenROAD.
